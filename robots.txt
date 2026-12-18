@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Закрываем технические директории
+Disallow: /admin/
+Disallow: /temp/
+Disallow: /cache/
+
+# Путь к карте сайта
+Sitemap: https://example-noutremont-nsk.ru/sitemap.xml
